@@ -1,17 +1,17 @@
 {
-  "version": "2026-11-30",
+  "version": "2026-12-01",
   "name": "GlassExpert-Feed",
   "repo": "https://github.com/amscreensolution-a11y/glass-expert-feed",
-  "updated_at": "2026-11-30T16:52:14+0530",
+  "updated_at": "2026-12-01T09:37:47+0530",
   "files": {
     "glass.sqlite": {
-      "sha256": "3f3c5ac6baad49046211a01ee0711a5d3942288f90291d7ba54ef4a817b9f0dc",
+      "sha256": "bd97372dc2724471791e0c8ce1f9a9ec32c77cbec2e23da046b52e76389ebb5a",
       "size": 2752512,
       "url": "https://raw.githubusercontent.com/amscreensolution-a11y/glass-expert-feed/main/glass.sqlite"
     },
     "glass.json": {
-      "sha256": "5c3be2935cdd9f4e64eb2f2dc054021c48befa2c463d9aa2847764580b3f7df6",
-      "size": 1574944,
+      "sha256": "fc02d59a7acf15cd772653ab040c3f6ba7d22e1e7769f649c6c4f117db070ab0",
+      "size": 1574959,
       "url": "https://raw.githubusercontent.com/amscreensolution-a11y/glass-expert-feed/main/glass.json"
     },
     "glass.py": {
